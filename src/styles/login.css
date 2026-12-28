@@ -1,0 +1,32 @@
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: var(--color-navy);
+}
+
+.login__card {
+  width: 100%;
+  max-width: 24rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.login__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-primary);
+}
+
+.login__brand h1 {
+  color: var(--color-text);
+}
+
+.login__link {
+  color: var(--color-primary);
+  text-align: center;
+  font-size: 0.9rem;
+}
